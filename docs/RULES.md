@@ -1,0 +1,12 @@
+# Agent rules
+
+1. Every agent has its own workspace folder and its own Blender file. It only writes there.
+2. An agent never edits another agent's files.
+3. To get something from another agent, post a request file in requests/ (see requests/FORMAT.md).
+4. The owner agent puts a versioned COPY of the item into the requester's incoming folder.
+5. Original source files are read-only. Shared results have a name, version, date and source.
+6. Conflicts go to the orchestrator. They are never silently overwritten.
+7. Only the assembler agent edits the master scene.
+8. Heavy GPU jobs run one at a time.
+9. Local models by default. Nothing goes online without the owner's explicit permission.
+10. Every asset records its source and licence.

@@ -1,0 +1,41 @@
+# Secrets - never commit these
+.env
+.env.*
+*.key
+*.pem
+secrets/
+auth.json
+
+# Model weights and big downloads
+models/
+*.safetensors
+*.ckpt
+*.gguf
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Video, audio and renders
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.flac
+renders/
+output/
+
+# Blender backups, caches and tool folders
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+node_modules/
+.venv/
+
+# OS files
+Thumbs.db
+.DS_Store
