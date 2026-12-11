@@ -2,7 +2,7 @@
 
 1. Every agent has its own workspace folder and its own Blender file. It only writes there.
 2. An agent never edits another agent's files.
-3. To get something from another agent, post a request file in requests/ (see requests/FORMAT.md).
+3. To get something from another agent, post a request file in the project's requests folder (F:\AI\studio-data\projects\<project-id>\requests\). The format is in requests/FORMAT.md.
 4. The owner agent puts a versioned COPY of the item into the requester's incoming folder.
 5. Original source files are read-only. Shared results have a name, version, date and source.
 6. Conflicts go to the orchestrator. They are never silently overwritten.
